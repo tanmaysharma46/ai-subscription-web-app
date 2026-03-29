@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "Advanced AI chatbot for coding and writing.\nHelps solve problems and generate ideas instantly.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/Rpm54VTm/chatgpt-ai-logo-green-vector-48160147.webp",
+    "status": "popular"
+  },
+  {
+    "id": 2,
+    "title": "Gemini",
+    "description": "Google's powerful AI for text and reasoning.\nGreat for research, coding, and productivity tasks.",
+    "price": 19,
+    "image": "https://i.ibb.co.com/q3G5ybD9/in-this-photo-illustration-the-google-gemini-ai-logo-is-seen-displayed-on-a-smartphone-screen.webp",
+    "status": "mostwanted"
+  },
+  {
+    "id": 3,
+    "title": "Grok",
+    "description": "AI assistant integrated with X platform.\nProvides real-time answers and trending insights.",
+    "price": 16,
+    "image": "https://i.ibb.co.com/q8QNCyf/grok.webp",
+    "status": "favourite"
+  },
+  {
+    "id": 4,
+    "title": "Meta AI",
+    "description": "AI by Meta for chat and content generation.\nIntegrated across Facebook, Instagram, and WhatsApp.",
+    "price": 0,
+    "image": "https://i.ibb.co.com/YTPV2TQY/the-meta-ai-logo-appears-on-a-smartphone-screen-in-this-photo-illustration-in-ontario-canada.webp",
+    "status": "popular"
+  },
+  {
+    "id": 5,
+    "title": "DeepSeek",
+    "description": "AI model focused on coding and logic tasks.\nPerforms well in technical and reasoning problems.",
+    "price": 0,
+    "image": "https://i.ibb.co.com/hR2V03pp/6fd4073c516f4452d2921af91e90e0b8.webp",
+    "status": "mostwanted"
+  },
+   {
+    "id": 6,
+    "title": "Claude",
+    "description": "Anthropic's thoughtful and safe AI model.\nBest for long-context writing, analysis, and coding.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/YT2FXrCb/Claude-AI-Logo-With-Color-Background-1024x576.webp",
+    "status": "favourite"
+  },
+   {
+    "id": 7,
+    "title": "Mistral",
+    "description": "European AI company known for efficient models.\nStrong performance in coding and multilingual tasks.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/PvT46Dsz/mistral-280x184-overview-2x.webp",
+    "status": "favourite"
+  },
+  {
+    "id": 8,
+    "title": "Kimi",
+    "description": "AI tool for generating stunning images.\nTurns text prompts into high-quality artwork.",
+    "price": 15,
+    "image": "https://i.ibb.co.com/rKMYjb0Z/KIMI-K2-842x561.webp",
+    "status": "popular"
+  },
+  {
+    "id": 9,
+    "title": "Perplexity AI",
+    "description": "AI-powered search engine with citations.\nGives accurate answers with real-time sources.",
+    "price": 0,
+    "image": "https://i.ibb.co.com/HpK4L59Z/Join-Perplexity-Merchant-Program.webp",
+    "status": "mostwanted"
+  }
+]

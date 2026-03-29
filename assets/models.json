@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "The world's most popular AI assistant by OpenAI.\nVersatile for writing, coding, reasoning, and creative tasks.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/81tbLmd/chat-Gpt.webp",
+    "status": "popular"
+  },
+  {
+    "id": 2,
+    "title": "Grok",
+    "description": "Built by xAI with real-time knowledge from X.\nHelpful, witty, and maximally truth-seeking AI.",
+    "price": 30,
+    "image": "https://i.ibb.co.com/2YfGKc3w/grok-logo-png-seeklogo-615650.webp",
+    "status": "favourite"
+  },
+  {
+    "id": 3,
+    "title": "DeepSeek",
+    "description": "Powerful open-source focused AI from China.\nExcellent at coding, math, and cost-effective reasoning.",
+    "price": 0,
+    "image": "https://i.ibb.co.com/hR2V03pp/6fd4073c516f4452d2921af91e90e0b8.webp",
+    "status": "mostwanted"
+  },
+  {
+    "id": 4,
+    "title": "Gemini",
+    "description": "Google's advanced multimodal AI.\nDeep integration with Google ecosystem and strong reasoning.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/ks4PW13S/gemini-ai-logo-vector-60686081.webp",
+    "status": "popular"
+  },
+  {
+    "id": 5,
+    "title": "Claude",
+    "description": "Anthropic's thoughtful and safe AI model.\nBest for long-context writing, analysis, and coding.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/cK2VF21B/claude-ai-logo-rounded-hd-free-png.webp",
+    "status": "favourite"
+  },
+  {
+    "id": 6,
+    "title": "Kimi",
+    "description": "Moonshot AI's fast and intelligent Chinese AI.\nExcellent long-context handling and creative capabilities.",
+    "price": 0,
+    "image": "https://i.ibb.co.com/rKMYjb0Z/KIMI-K2-842x561.webp",
+    "status": "mostwanted"
+  },
+  {
+    "id": 7,
+    "title": "Perplexity",
+    "description": "AI-powered search engine with real-time web access.\nDelivers accurate answers with sources.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/HpK4L59Z/Join-Perplexity-Merchant-Program.webp",
+    "status": "popular"
+  },
+  {
+    "id": 8,
+    "title": "Mistral",
+    "description": "European AI company known for efficient models.\nStrong performance in coding and multilingual tasks.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/PvT46Dsz/mistral-280x184-overview-2x.webp",
+    "status": "favourite"
+  },
+  {
+    "id": 9,
+    "title": "Meta AI",
+    "description": "Meta's powerful Llama-based AI assistant.\nIntegrated across WhatsApp, Instagram, and Facebook.",
+    "price": 0,
+    "image": "https://i.ibb.co.com/gZKpCqPQ/the-meta-ai-logo-displays-on-the-screen-of-a-smartphone-placed-on-a-surface-reflecting-the.webp",
+    "status": "popular"
+  },
+  {
+    "id": 10,
+    "title": "Qwen",
+    "description": "Alibaba's high-performing Chinese AI series.\nOutstanding in coding, math, and multilingual understanding.",
+    "price": 0,
+    "image": "https://i.ibb.co.com/cXh2SvnN/original-84e4f98cdc65b59636f4bb8104c3bbd3.webp",
+    "status": "mostwanted"
+  },
+  {
+    "id": 11,
+    "title": "Copilot",
+    "description": "Microsoft's AI assistant powered by GPT models.\nExcellent integration with Office 365 and Windows.",
+    "price": 20,
+    "image": "https://i.ibb.co.com/cKtMqCx7/9b4e5e805f335616421e944e922e30ca.webp",
+    "status": "popular"
+  }
+]

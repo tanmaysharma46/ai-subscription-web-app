@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* component is an independent ,reusable building block */
